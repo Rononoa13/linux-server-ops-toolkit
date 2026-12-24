@@ -1,3 +1,4 @@
+```
 linux-server-ops-toolkit/
 │
 ├── server-ops.sh
@@ -25,3 +26,4 @@ linux-server-ops-toolkit/
 ├── tests/
 │
 └── README.md
+```
